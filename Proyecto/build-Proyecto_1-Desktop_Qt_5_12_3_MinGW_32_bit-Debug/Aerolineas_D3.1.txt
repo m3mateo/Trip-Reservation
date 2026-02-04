@@ -1,0 +1,3 @@
+ Asientos Ocupados:F12
+E12
+E16

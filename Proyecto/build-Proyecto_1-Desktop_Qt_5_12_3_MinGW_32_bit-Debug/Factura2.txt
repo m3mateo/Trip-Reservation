@@ -1,0 +1,14 @@
+Destino: Galapagos, Ecuador. 
+Fecha de salida: Febrero / 3
+Fecha de regreso: Febrero / 7
+Dias de estadia: 30
+Numero de pasajeros: 1
+Aerolinea:  Aerogal
+Pasajero [1]: Mateo Martinez      Asiento: F20
+
+Valor: $325.000000
+Hotel: Hotel Espnia ***
+ Valor: 1110.000000
+Transporte: Pequeño
+Valor: $0.000000
+Total a Pagar: 10860.000000

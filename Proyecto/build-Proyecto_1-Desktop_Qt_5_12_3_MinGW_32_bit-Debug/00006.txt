@@ -1,0 +1,16 @@
+Destino: Nassau, Las Bahamas. 
+Fecha de salida: Abril  / 23
+Fecha de regreso: Abril  / 25
+Dias de estadia: 30
+Numero de pasajeros: 2
+Aerolinea:  Lan
+Pasajero [1]: kuksd jhdhgvjd      Asiento: A15
+Pasajero [2]: jsdgdffskdh duhfk      Asiento: B15
+
+Valor: $648.000000
+Hotel: Rosewood Bahia Mar *****
+ Valor: 36240.000000
+Transporte: Tour
+Valor: $4890.000000
+Total a Pagar: 50850.000000
+Codigo Factura: 00006.txt

@@ -1,0 +1,30 @@
+   Destino: 
+Nassau, Las Bahamas. 
+   Fecha de salida: 
+Enero / 2
+   Fecha de regreso: 
+Enero / 6
+   Dias de estadia: 
+4
+   Numero de pasajeros: 
+1
+   Aerolinea:
+  Copa
+   Pasajero [1]: 
+sdnfsfhs sjhdfs 
+   Asiento: 
+F20
+
+   Valor ($): 
+295.000000
+   Hotel:
+ Breezes Resort Bahamas ***
+   Valor ($): 
+340.000000
+   Transporte:
+ Pequenio
+   Valor ($): 
+148.000000
+   Total a Pagar: 
+1668.000000
+  Codigo Factura: 000044.txt

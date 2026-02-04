@@ -1,0 +1,15 @@
+Destino: Bavaro, Republica Domincana. 
+Fecha de salida: Febrero / 3
+Fecha de regreso: Febrero / 6
+Dias de estadia: 30
+Numero de pasajeros: 2
+Aerolinea:  Copa
+Pasajero [1]: dfbdj jdffsgkdfjg      Asiento: D20
+Pasajero [2]: kjdfhshdj jdhfjd      Asiento: E20
+
+Valor: $804.000000
+Hotel: Grand Coast ***
+ Valor: 2040.000000
+Transporte: Pequeño
+Valor: $1020.000000
+Total a Pagar: 15120.000000

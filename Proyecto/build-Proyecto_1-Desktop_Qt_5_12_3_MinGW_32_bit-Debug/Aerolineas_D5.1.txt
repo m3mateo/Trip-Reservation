@@ -1,0 +1,4 @@
+ Asientos Ocupados:A01
+A02
+A03
+A04

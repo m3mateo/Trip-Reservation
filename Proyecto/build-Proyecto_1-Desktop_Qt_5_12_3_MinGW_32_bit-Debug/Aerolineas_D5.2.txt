@@ -1,0 +1,5 @@
+ Asientos Ocupados:F20
+E11
+A13
+B13
+D20

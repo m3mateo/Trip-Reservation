@@ -1,0 +1,17 @@
+Destino: Cancun, Mexico. 
+Fecha de salida: Marzo / 2
+Fecha de regreso: Marzo / 7
+Dias de estadia: 30
+Numero de pasajeros: 2
+Aerolinea:  Aeromexico
+Pasajero [1]: Mateo Martinez      Asiento: F12
+Pasajero [2]: Mario Miguel Martinez      Asiento: E12
+
+ Valor: 1512.000000
+Hotel: Solaris Cancun ****
+ Valor: 10200.000000
+Transporte:No se eligio transporte
+ Valor: 0.000000
+Seguro de viaje: 
+ Valor: 867.000000
+Total a Pagar: 33747.000000

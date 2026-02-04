@@ -1,0 +1,13 @@
+Destino: Galapagos, Ecuador. 
+Fecha de salida: Junio / 34
+Fecha de regreso:  / 90
+Dias de estadia: 1256
+Numero de pasajeros: 0
+Aerolinea:  Lan
+
+Valor: $0.000000
+Hotel: Casa, 4 personas, cercano a la playa
+ Valor: 0.000000
+Transporte:No se eligio transporte
+Valor: $0.000000
+Total a Pagar: 486072.000000

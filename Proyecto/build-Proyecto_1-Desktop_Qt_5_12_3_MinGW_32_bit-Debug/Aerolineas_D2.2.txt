@@ -1,0 +1,6 @@
+ Asientos Ocupados:
+D06
+C09
+D06
+C06
+C06

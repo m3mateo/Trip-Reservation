@@ -1,0 +1,15 @@
+Destino: Galapagos, Ecuador. 
+Fecha de salida: Abril  / 1
+Fecha de regreso: Abril  / 15
+Dias de estadia: 30
+Numero de pasajeros: 2
+Aerolinea:  Aerogal
+Pasajero [1]: Jose Cueva      Asiento: A1
+Pasajero [2]: Cristian Ordoniez      Asiento: B1
+
+Valor: $900.000000
+Hotel: Finch Bay *****
+ Valor: 25560.000000
+Transporte: Tour
+Valor: $0.000000
+Total a Pagar: 39060.000000

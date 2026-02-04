@@ -1,0 +1,26 @@
+   Destino: 
+ 
+   Fecha de salida: 
+Abril  / 3
+   Fecha de regreso: 
+Abril  / 6
+   Dias de estadia: 
+3
+   Numero de pasajeros: 
+0
+   Aerolinea:
+ 
+
+   Valor ($): 
+0.000000
+   Hotel:
+ 
+   Valor ($): 
+0.000000
+   Transporte:
+ 
+   Valor ($): 
+0.000000
+   Total a Pagar: 
+0.000000
+  Codigo Factura: 000037.txt

@@ -1,0 +1,30 @@
+   Destino: 
+Las Vegas, Estados Unidos. 
+   Fecha de salida: 
+Enero / 2
+   Fecha de regreso: 
+Enero / 7
+   Dias de estadia: 
+5
+   Numero de pasajeros: 
+1
+   Aerolinea:
+  Copa
+   Pasajero [1]: 
+Mateo Maritnez 
+   Asiento: 
+C06
+
+   Valor ($): 
+793.000000
+   Hotel:
+ Departamento (studio), 2 personas
+   Valor ($): 
+500.000000
+   Transporte:
+No se eligio transporte
+   Valor ($): 
+0.000000
+   Total a Pagar: 
+1293.000000
+  Codigo Factura: 000047.txt

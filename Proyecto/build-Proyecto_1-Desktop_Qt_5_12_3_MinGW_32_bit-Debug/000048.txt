@@ -1,0 +1,30 @@
+   Destino: 
+Las Vegas, Estados Unidos. 
+   Fecha de salida: 
+Enero / 6
+   Fecha de regreso: 
+Enero / 9
+   Dias de estadia: 
+3
+   Numero de pasajeros: 
+1
+   Aerolinea:
+  Copa
+   Pasajero [1]: 
+Mateo Martinez 
+   Asiento: 
+C06
+
+   Valor ($): 
+793.000000
+   Hotel:
+ Bellagio *****
+   Valor ($): 
+2568.000000
+   Transporte:
+ Pequenio
+   Valor ($): 
+123.000000
+   Total a Pagar: 
+3484.000000
+  Codigo Factura: 000048.txt
